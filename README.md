@@ -56,7 +56,7 @@ Developed DAX measures to calculate financial and operational KPIs.
 
 **5. Data Visualisation**
 
-Developed two interactive dashboards with KPI cards, charts, tables, and dynamic slicers.
+Developed two interactive dashboards with KPI cards, charts, tables, dynamic slicers and tooltips.
 
 **6. Business Analysis**
 
