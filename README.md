@@ -10,35 +10,28 @@ E-commerce businesses often struggle to monitor sales performance, profitability
 
 ## 🖼️ Dashboard Preview
 
-Dashboard 1: Executive Sales Overview
+## Dashboard 1: Executive Sales Overview
 
 <img width="608" height="344" alt="executive_sales_overview" src="https://github.com/user-attachments/assets/3041ae7b-a687-4700-9a79-82e4a2c726e6" />
 
-Dashboard 2: Product Performance & Order Insights
+
+## Dashboard 2: Product Performance & Order Insights
 <img width="608" height="346" alt="product_order_insights" src="https://github.com/user-attachments/assets/e5924f55-a813-4209-9fb3-e1f8f1b7aaed" />
+
 
 ## ⚙️ Dashboard Features
 
-- Interactive filters and slicers
-- Financial and operational KPI monitoring
-- Monthly revenue and profit trends
-- Product and category performance analysis
-- Customer segment and geographical analysis
-- Sales platform performance comparison
-- Order fulfilment and cancellation analysis
-- Product return rate analysis
+- Interactive slicers and dynamic filtering
+- Financial and operational KPI cards
+- Monthly revenue and profit trend analysis
+- Product, category, and customer segment comparisons
+- Geographical and sales platform performance analysis
+- Order fulfilment and cancellation tracking
+- Product return rate and order volume analysis
 
 ## 📌 Project Overview
 
-This project presents two interactive Power BI dashboards designed to provide insights into e-commerce sales, profitability, product performance, and order management.
-
-The dashboards enable users to:
-- Monitor financial and operational KPIs.
-- Analyse monthly revenue and profitability trends.
-- Identify high- and low-performing products.
-- Compare customer segments, countries, and sales platforms.
-- Track delivered, pending, and cancelled orders.
-- Evaluate product return rates across categories.
+This project presents two interactive Power BI dashboards designed to analyse e-commerce sales, profitability, product performance, and order fulfilment. The dashboards transform transactional data into actionable business insights to support financial monitoring, operational efficiency, and data-driven decision-making.
 
 ## 🔄 Project Workflow
 
