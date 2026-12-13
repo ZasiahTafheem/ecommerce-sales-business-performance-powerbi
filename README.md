@@ -72,7 +72,7 @@ Dashboard 1: Executive Sales Overview
 | 💵 Gross Profit | $321.69K|
 | 📈 Profit Margin	| 26.46% |
 |🛒 Total Orders |1.0K |
-|💳 Average Order Value |$1.64K |
+|💳 Average Order Value |$1.22K |
 
 Dashboard 2: Product Performance & Order Insights
 | KPI | Value |
@@ -139,12 +139,7 @@ Microsoft Power BI | Excel | Power Query | DAX
 
 ## 🧮 Sample DAX Measures
 
-Total Revenue
-Gross Profit
-Profit Margin (%)
-Total Orders
-Return Rate (%)
-Cancellation Rate (%)
+Total Revenue | Gross Profit | Profit Margin(%) | Total Orders| Return Rate(%) | Cancellation Rate(%)
 
 ## 🗂️ Dataset Used
 
