@@ -6,17 +6,16 @@
 
 ## 🎯 Business Problem
 
-E-commerce businesses often struggle to monitor sales performance, profitability, product performance, and order fulfilment across multiple sales channels and markets.
-
-This Power BI dashboard was developed to help business managers track key performance indicators (KPIs), analyse revenue and profitability trends, identify top- and low-performing products, monitor order cancellations and returns, and support data-driven decisions for business growth and operational improvement.
+E-commerce businesses often struggle to monitor sales performance, profitability, product performance, and order fulfilment across multiple sales channels and markets. This Power BI dashboard was developed to help business managers track key performance indicators (KPIs), analyse revenue and profitability trends, identify top- and low-performing products, monitor order cancellations and returns, and support data-driven decisions for business growth and operational improvement.
 
 ## 🖼️ Dashboard Preview
 
 Dashboard 1: Executive Sales Overview
 
+<img width="608" height="344" alt="executive_sales_overview" src="https://github.com/user-attachments/assets/3041ae7b-a687-4700-9a79-82e4a2c726e6" />
 
 Dashboard 2: Product Performance & Order Insights
-
+<img width="608" height="346" alt="product_order_insights" src="https://github.com/user-attachments/assets/e5924f55-a813-4209-9fb3-e1f8f1b7aaed" />
 
 ## ⚙️ Dashboard Features
 
@@ -43,30 +42,30 @@ The dashboards enable users to:
 
 ## 🔄 Project Workflow
 
-1. Data Extraction
+**1. Data Extraction**
 
 Imported transactional e-commerce data from Excel into Power BI.
 
-2. Data Cleaning & Transformation
+**2. Data Cleaning & Transformation**
 
 Checked for duplicate records, missing values, and inconsistent data.
 Standardised data types, dates, and order statuses using Power Query.
 
-3. Data Modelling
+**3. Data Modelling**
 
 Organised data using a star-schema model.
 Established relationships between fact and dimension tables.
 Created a date dimension for time-based analysis.
 
-4. DAX Calculations
+**4. DAX Calculations**
 
 Developed DAX measures to calculate financial and operational KPIs.
 
-5. Data Visualisation
+**5. Data Visualisation**
 
 Developed two interactive dashboards with KPI cards, charts, tables, and dynamic slicers.
 
-6. Business Analysis
+**6. Business Analysis**
 
 Analysed dashboard results to identify key business insights and propose actionable recommendations.
 
@@ -76,7 +75,6 @@ Dashboard 1: Executive Sales Overview
 
 | KPI | Value |
 |------|-------|
-|💰 Total Revenue|	$1.22M |
 |💰 Total Revenue	| $1.22M |
 | 💵 Gross Profit | $321.69K|
 | 📈 Profit Margin	| 26.46% |
@@ -93,31 +91,15 @@ Dashboard 2: Product Performance & Order Insights
 
 ## 📈 Key Business Insights
 
-1. Sales and Profitability
-The business generated $1.22M in revenue and $321.69K in gross profit, achieving a 26.46% profit margin.
-Monthly revenue fluctuated throughout the year, with September recording the highest sales and April the lowest.
-Gross profit generally followed revenue trends, indicating a positive relationship between sales volume and absolute profitability.
-
-3. Product and Category Performance
-Electronics dominated revenue generation, contributing approximately $701K, or 57% of total revenue.
-Headphones ($188K) and Laptops ($167K) were the highest revenue-generating products.
-The five lowest-profit products belonged to the Books category, highlighting differences in product-level profit contributions.
-
-5. Customer and Market Performance
-Corporate customers generated the highest revenue ($391K), followed by Premium customers ($313K).
-The United States generated the highest revenue among the five leading countries, while Japan recorded the highest gross profit.
-Revenue was relatively evenly distributed across eBay (34.6%), Shopify (32.7%), and Amazon (32.7%).
-
-7. Order Fulfilment
-The business recorded approximately 1,000 orders, including 893 delivered orders.
-Monthly order volumes fluctuated between 66 and 96 orders.
-The cancellation rate was 4.10%, highlighting the importance of monitoring order fulfilment performance.
-
-9. Product Returns
-The overall return rate was 9.85%.
-Home & Kitchen and Sports recorded the highest return rates, approximately 13.5%.
-Fashion recorded the lowest return rate, approximately 5.5%, demonstrating differences in return behaviour across product categories.
-
+- The business generated $1.22M in revenue and $321.69K in gross profit, achieving a 26.46% profit margin.
+- September recorded the highest monthly revenue, while April had the lowest, indicating fluctuations in sales performance throughout the year.
+- Electronics dominated sales, contributing approximately 57% of total revenue, making it the leading product category.
+- Corporate customers generated the highest revenue ($391K), followed by Premium customers ($313K), highlighting their importance to overall sales performance.
+- Revenue was relatively evenly distributed across eBay (34.6%), Shopify (32.7%), and Amazon (32.7%), indicating a balanced sales contribution across platforms.
+- Headphones ($188K) and Laptops ($167K) were the highest revenue-generating products, while products in the Books category recorded the lowest gross profit contributions.
+- The business recorded 893 delivered orders out of approximately 1,000 orders, with a 4.10% cancellation rate, highlighting the importance of monitoring order fulfilment.
+- The overall return rate was 9.85%, with Home & Kitchen and Sports recording the highest category-level return rates (approximately 13.5%), indicating areas requiring further investigation.
+  
 ## 🔍 Business Questions Answered
 
 ✅ How much revenue and gross profit does the business generate?
@@ -137,24 +119,6 @@ Fashion recorded the lowest return rate, approximately 5.5%, demonstrating diffe
 ✅ Which product categories have the highest return rates?
 
 ## 💡 Business Recommendations
-2. Optimise Product Performance
-Prioritise inventory planning for high-revenue products such as Headphones and Laptops.
-Evaluate the profitability and demand of low-performing products before making inventory decisions.
-Monitor Electronics performance because of its substantial contribution to total revenue.
-3. Strengthen Customer and Market Strategies
-Explore customer retention strategies for Corporate and Premium segments.
-Investigate opportunities in profitable geographical markets.
-Evaluate platform-specific performance to improve marketing and sales allocation.
-4. Improve Order Fulfilment
-Monitor cancellation patterns and investigate potential operational issues.
-Use monthly order trends to support inventory and fulfilment planning.
-Track delivery performance to identify opportunities for operational improvement.
-5. Reduce Product Returns
-Prioritise return investigations for Home & Kitchen and Sports.
-Examine product descriptions, quality, customer feedback, and return reasons.
-Monitor category-level return rates to evaluate the effectiveness of corrective actions.
-
-💡 Business Recommendations
 - Improve Revenue and Profitability: Investigate low-performing sales months, optimise pricing strategies, and monitor profit margins.
 
 - Optimise Product Performance: Prioritise inventory for high-revenue products and review low-profit products to improve profitability.
@@ -189,22 +153,28 @@ Total Orders
 Return Rate (%)
 Cancellation Rate (%)
 
-
 ## 🗂️ Dataset Used
 
 The project uses an e-commerce transactional dataset containing approximately 1,000 order records from 2026
 (Source: vizspire). The dataset includes:
 
-📦 Product Information: Product Name and Category
+📦 Product Information: Product ID, Product Name and Category
+
 🧾 Sales Transactions: Order Date, Quantity, Revenue, and Profit
+
 👥 Customer Information: Customer Segment
-🌍 Geographical Information: Country
+
+🌍 Geographical Information: Country, Region
+
 🛒 Sales Platforms: eBay, Shopify, and Amazon
+
 🚚 Order Information: Delivery, Pending, and Cancellation Status
+
 🔄 Product Returns and Refund Information
 
 ## 📁 Repository Structure
 
+```text
 ecommerce-business-performance-powerbi/
 │
 ├── README.md
@@ -222,3 +192,16 @@ ecommerce-business-performance-powerbi/
 │
 └── documentation/
     └── dax_measures.md
+```
+## 👨‍💻 Author
+
+**Zasiah Tafheem**
+
+HDR Student | Aspiring Data Analyst
+
+📩 zasiahtafheem1@gmail.com
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a star ⭐.
+Feel free to connect with me to discuss data analytics, Power BI, and business intelligence projects.
