@@ -1,0 +1,72 @@
+## 🧮 Sample DAX Measures
+
+### 1. Total Revenue
+```dax
+Total Revenue =
+SUM(fact_sales[Revenue])
+```
+
+### 2. Gross Profit
+```dax
+Gross Profit =
+SUM(fact_sales[Gross_Profit])
+```
+
+### 3. Profit Margin (%)
+```dax
+Profit Margin % =
+DIVIDE([Gross Profit], [Total Revenue], 0)
+```
+
+### 4. Total Orders
+```dax
+Total Orders =
+DISTINCTCOUNT(fact_sales[Order_ID])
+```
+
+### 5. Average Order Value (AOV)
+```dax
+AOV =
+DIVIDE([Total Revenue], [Total Orders], 0)
+```
+
+### 6. Delivered Orders
+```dax
+Delivered Orders =
+CALCULATE(
+    [Total Orders],
+    fact_sales[Order_status] = "Delivered"
+)
+```
+
+### 7. Total Units Sold
+```dax
+Total Units Sold =
+SUM(fact_sales[Quantity])
+```
+
+### 8. Return Rate (%)
+```dax
+Return Rate % =
+DIVIDE(
+    CALCULATE(
+        [Total Orders],
+        fact_sales[Return_Status] = "Returned"
+    ),
+    [Total Orders],
+    0
+)
+```
+
+### 9. Cancellation Rate (%)
+```dax
+Cancellation Rate % =
+DIVIDE(
+    CALCULATE(
+        [Total Orders],
+        fact_sales[Order_status] = "Cancelled"
+    ),
+    [Total Orders],
+    0
+)
+```
