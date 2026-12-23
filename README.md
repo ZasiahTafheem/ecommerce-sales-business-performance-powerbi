@@ -160,6 +160,11 @@ The project uses an e-commerce transactional dataset containing approximately 1,
 
 🔄 Product Returns and Refund Information
 
+## 🤖 AI Assistance
+
+Microsoft Copilot provided suggestions for dashboard colour schemes, business questions, and DAX measures. The final dashboard design, implementation, and validation were completed independently.
+
+
 ## 📁 Repository Structure
 
 ```text
