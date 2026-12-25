@@ -12,6 +12,10 @@ E-commerce businesses often struggle to monitor sales performance, profitability
 
 ## Dashboard 1: Executive Sales Overview
 
+
+https://github.com/user-attachments/assets/ba2977d6-c41c-49a4-aaf7-7cb951edf15f
+
+
 <img width="608" height="344" alt="executive_sales_overview" src="https://github.com/user-attachments/assets/3041ae7b-a687-4700-9a79-82e4a2c726e6" />
 
 
