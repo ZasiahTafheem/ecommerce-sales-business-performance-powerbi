@@ -178,10 +178,6 @@ ecommerce-business-performance-powerbi/
 │
 ├── data/
 │   └── ecommerce_sales.xlsx
-│
-├── powerbi/
-│   └── ecommerce_dashboard.pbix
-│
 ├── screenshots/
 │   ├── executive_sales_overview.png
 │   ├── product_order_insights.png
