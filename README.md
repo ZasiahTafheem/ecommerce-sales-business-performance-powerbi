@@ -134,8 +134,6 @@ Dashboard 2: Product Performance & Order Insights
 - DAX Calculations
 - KPI Development
 - Interactive Data Visualisation
-- Business Intelligence Reporting
-- Data-Driven Recommendations
 
 ## 💻 Technology Stack
 
